@@ -1,0 +1,88 @@
+Modules list:
+-------------
+display.s.11484.0.o:
+    CODE              Offs=000000  Size=0002FA  Align=00001  Fill=0000
+    RODATA            Offs=000000  Size=001BD0  Align=00001  Fill=0000
+    BSS               Offs=000000  Size=0000B0  Align=00001  Fill=0000
+    ZEROPAGE          Offs=000000  Size=000055  Align=00001  Fill=0000
+    HEADER            Offs=000000  Size=000009  Align=00001  Fill=0000
+    PLAY              Offs=000000  Size=001D51  Align=00001  Fill=0000
+    CRT               Offs=000000  Size=000050  Align=00001  Fill=0000
+    CHIP5             Offs=000000  Size=000010  Align=00001  Fill=0000
+main.c.11484.1.o:
+    CODE              Offs=0002FA  Size=00006F  Align=00001  Fill=0000
+    BSS               Offs=0000B0  Size=000002  Align=00001  Fill=0000
+C:\cc65\lib/vic20.lib(incsp1.o):
+    CODE              Offs=000369  Size=000007  Align=00001  Fill=0000
+C:\cc65\lib/vic20.lib(pusha.o):
+    CODE              Offs=000370  Size=000016  Align=00001  Fill=0000
+C:\cc65\lib/vic20.lib(zeropage.o):
+    ZEROPAGE          Offs=000055  Size=00001A  Align=00001  Fill=0000
+
+
+Segment list:
+-------------
+Name                   Start     End    Size  Align
+----------------------------------------------------
+CHIP5                 000000  00000F  000010  00001
+CRT                   000000  00004F  000050  00001
+ZEROPAGE              000002  000070  00006F  00001
+BSS                   001B00  001BB1  0000B2  00001
+PLAY                  006000  007D50  001D51  00001
+HEADER                00A000  00A008  000009  00001
+CODE                  00A009  00A38E  000386  00001
+RODATA                00A38F  00BF5E  001BD0  00001
+
+
+Exports list by name:
+---------------------
+__STARTUP__               000001 REA    _erase_shot               006000 RLA    
+_main                     00A345 RLA    _move_shot                00600C RLA    
+_next_cue                 00A1AD RLA    _play_tick                0062C9 RLA    
+_sound_tick               00A11C RLA    _start_scene              00A0E7 RLA    
+_sync_video               00A0DA RLA    c_sp                      000057 RLZ    
+incsp1                    00A372 RLA    pusha                     00A37D RLA    
+
+
+
+Exports list by value:
+----------------------
+__STARTUP__               000001 REA    c_sp                      000057 RLZ    
+_erase_shot               006000 RLA    _move_shot                00600C RLA    
+_play_tick                0062C9 RLA    _sync_video               00A0DA RLA    
+_start_scene              00A0E7 RLA    _sound_tick               00A11C RLA    
+_next_cue                 00A1AD RLA    _main                     00A345 RLA    
+incsp1                    00A372 RLA    pusha                     00A37D RLA    
+
+
+
+Imports list:
+-------------
+__STARTUP__ (display.s.11484.0.o):
+    main.c.11484.1.o          main.c.11484.1.s:13
+_erase_shot (display.s.11484.0.o):
+    main.c.11484.1.o          main.c.11484.1.s:17
+_main (main.c.11484.1.o):
+    display.s.11484.0.o       display.s:2
+_move_shot (display.s.11484.0.o):
+    main.c.11484.1.o          main.c.11484.1.s:18
+_next_cue (display.s.11484.0.o):
+    main.c.11484.1.o          main.c.11484.1.s:19
+_play_tick (display.s.11484.0.o):
+    main.c.11484.1.o          main.c.11484.1.s:20
+_sound_tick (display.s.11484.0.o):
+    main.c.11484.1.o          main.c.11484.1.s:16
+_start_scene (display.s.11484.0.o):
+    main.c.11484.1.o          main.c.11484.1.s:14
+_sync_video (display.s.11484.0.o):
+    main.c.11484.1.o          main.c.11484.1.s:15
+c_sp (zeropage.o):
+    pusha.o                   runtime/pusha.s:8
+    incsp1.o                  runtime/incsp1.s:8
+    main.c.11484.1.o          main.c.11484.1.s:10
+    display.s.11484.0.o       display.s:3
+incsp1 (incsp1.o):
+    main.c.11484.1.o          main.c.11484.1.s:98
+pusha (pusha.o):
+    main.c.11484.1.o          main.c.11484.1.s:98
+
