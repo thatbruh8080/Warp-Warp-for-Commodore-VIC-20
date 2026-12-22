@@ -4,10 +4,10 @@ As the name suggests this is a port of Namco's 1981 game Warp & Warp for The Fri
 Original game's obviously made by Namco in 1981. This's a fan port and I'm not affiliated with these guys (Namco please don't sue me)
 
 <div>
-  <img src="./mockup/vice-screen-2026122210543193.png" width="48%"/>
-  <img src="./mockup/vice-screen-2026122210550186.png" width="48%"/>
-  <img src="./mockup/vice-screen-2026122210552917.png" width="48%"/>
-  <img src="./mockup/vice-screen-2026122210555978.png" width="48%"/>
+  <img src="./mockup/vice-screen-2026122210543193.png" width="50%"/>
+  <img src="./mockup/vice-screen-2026122210550186.png" width="50%"/>
+  <img src="./mockup/vice-screen-2026122210552917.png" width="50%"/>
+  <img src="./mockup/vice-screen-2026122210555978.png" width="50%"/>
 </div>
 
 Basically you play as some dude (Monster Fighter I think) and you have to wipe these things sticking their tongues out, or Berobero as they called, out of the face of two worlds. You can do that in these two worlds, Space World and Maze World. In the middle theres a Warp Zone which occasionally flashes and while that flashes you can go to the Warp Zone and warp to the other world
