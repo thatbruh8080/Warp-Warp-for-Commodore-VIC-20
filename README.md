@@ -5,17 +5,8 @@ Original game's obviously made by Namco in 1981. This's a fan port and I'm not a
 
 <div>
   <img src="./mockup/vice-screen-2026122210543193"/>
-<div>
-
-<div>
   <img src="./mockup/vice-screen-2026122210550186"/>
-<div>
-
-<div>
   <img src="./mockup/vice-screen-2026122210552917"/>
-<div>
-
-<div>
   <img src="./mockup/vice-screen-2026122210555978"/>
 </div>
 
