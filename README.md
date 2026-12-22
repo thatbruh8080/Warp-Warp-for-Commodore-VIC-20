@@ -1,7 +1,7 @@
 # Warp-Warp-for-Commodore-VIC-20
 As the name suggests this is a port of Namco's 1981 game Warp & Warp for The Friendly Computer. First project of mine for a 6502 based system (with assembly) using cc65 and ca65 and with background music yooo
 
-Original game's obviously made by Namco in 1981. This's a fan port and I'm not affiliated with these guys!
+Original game's obviously made by Namco in 1981. This's a fan port and I'm not affiliated with these guys (Namco please don't sue me)
 
 <div>
   <img src="./mockup/vice-screen-2026122210543193.png" width="48%"/>
@@ -20,8 +20,11 @@ In Maze World (tell me that looks like a maze) you can drop bombs Bomberman-styl
 # Controls
 
 `5` inserts credit from the default MAME days
+
 `1/2` Starts a one-player two-player game
+
 `Cursor keys or IJKL` moves the Monster Fighter (eventually i'll add the ability for more control options and the ability to redefine keys but unfortunately keyboard is the only option)
+
 `A` shoots/leaves a bomb
 
 # Keep in mind that
